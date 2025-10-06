@@ -4,10 +4,10 @@ import { getMedicamento as getMedicamentoFromService } from "../services/medicam
 
 export const getMedicamento = async (req, res) => {
 
-  const { id_paciente } = req.params
+  const { id } = req.params
 
   try {
-    const medicamento = await getMedicamentoFromService(id_paciente);
+    const medicamento = await getMedicamentoFromService(id);
     res.status(200).json({
       success: true,
       data: medicamento,
